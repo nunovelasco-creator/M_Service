@@ -49,6 +49,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 ### Recent releases
 
+- [v1.7.12](https://github.com/nunovelasco-creator/M_Service/releases/tag/v1.7.12) — 2026-12-17
 - [v1.7.11](https://github.com/nunovelasco-creator/M_Service/releases/tag/v1.7.11) — 2026-12-17
 - [v1.7.10](https://github.com/nunovelasco-creator/M_Service/releases/tag/v1.7.10) — 2026-12-17
 - [Installation catalog](https://github.com/nunovelasco-creator/M_Service/releases/tag/catalog)
