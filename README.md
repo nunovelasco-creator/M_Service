@@ -36,7 +36,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [f70cf1df](https://github.com/nunovelasco-creator/M_Service/commit/f70cf1dfa2f9d6e98bdbcf2e55e1a5b3b8ab60e1) — 2026-12-17
+- **Latest change on main:** [06ed6823](https://github.com/nunovelasco-creator/M_Service/commit/06ed6823c720d311cd2f4460c4b5fb5f88666da5) — 2026-12-17
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_Service/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Service/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_Service/actions)
 - **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -48,12 +48,16 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 ### Recent releases
 
+- [v1.7.11](https://github.com/nunovelasco-creator/M_Service/releases/tag/v1.7.11) — 2026-12-17
 - [v1.7.10](https://github.com/nunovelasco-creator/M_Service/releases/tag/v1.7.10) — 2026-12-17
 - [Installation catalog](https://github.com/nunovelasco-creator/M_Service/releases/tag/catalog)
 - [See versions actually available in M_STORE](https://github.com/nunovelasco-creator/M_STORE#current-status)
 
 ### Recent changes
 
+- [06ed6823](https://github.com/nunovelasco-creator/M_Service/commit/06ed6823c720d311cd2f4460c4b5fb5f88666da5) · 2026-12-17 — docs: use English-only README content and templates
+- [517da110](https://github.com/nunovelasco-creator/M_Service/commit/517da11061a59280793659696d5162ed1c3b9afd) · 2026-12-17 — docs: use English-only README content and templates
+- [f769f829](https://github.com/nunovelasco-creator/M_Service/commit/f769f829a54e9b9ee1bb27a4d852b342c3527766) · 2026-12-17 — docs: use English-only README content and templates
 - [f70cf1df](https://github.com/nunovelasco-creator/M_Service/commit/f70cf1dfa2f9d6e98bdbcf2e55e1a5b3b8ab60e1) · 2026-12-17 — Align M&#95;Service 1.7.11 manifest with existing M&#95;STORE renderer 2.1.19
 - [de36edb4](https://github.com/nunovelasco-creator/M_Service/commit/de36edb4bbf527acf81a3bdb7940cfcccc29952c) · 2026-12-17 — docs: mirror original application documentation
 - [c38670d1](https://github.com/nunovelasco-creator/M_Service/commit/c38670d15630bbc588b9b6c1db54c3165afdb52a) · 2026-12-17 — Configure guarded 12-hour upstream qualification, SDK-free packaging, documentation and publishing
