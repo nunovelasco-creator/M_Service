@@ -37,7 +37,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [a1acd8d2](https://github.com/nunovelasco-creator/M_Service/commit/a1acd8d201423566b1cf31bf530bed7fb52c161b) — 2026-12-17
+- **Latest change on main:** [7e8e346c](https://github.com/nunovelasco-creator/M_Service/commit/7e8e346ce7fecdd4fad2673121bbe4a6cb89a2d8) — 2026-12-17
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_Service/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Service/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_Service/actions)
 - **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -45,7 +45,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 | Component | Version | Source |
 |---|---|---|
-| M&#95;Service | 1.7.12 | [Manifest](https://github.com/nunovelasco-creator/M_Service/blob/main/apps/service/app.json) |
+| M&#95;Service | 1.7.13 | [Manifest](https://github.com/nunovelasco-creator/M_Service/blob/main/apps/service/app.json) |
 
 ### Recent releases
 
@@ -57,14 +57,14 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 ### Recent changes
 
+- [7e8e346c](https://github.com/nunovelasco-creator/M_Service/commit/7e8e346ce7fecdd4fad2673121bbe4a6cb89a2d8) · 2026-12-17 — Qualify approved HD icon as new immutable 1.7.13 package
+- [4153ed33](https://github.com/nunovelasco-creator/M_Service/commit/4153ed331e5934d4005532d7464c34047d3e1c6e) · 2026-12-17 — Integrate approved M&#95;STORE HD 352px launcher icon
 - [a1acd8d2](https://github.com/nunovelasco-creator/M_Service/commit/a1acd8d201423566b1cf31bf530bed7fb52c161b) · 2026-12-17 — docs: mirror original application documentation
 - [4ca5be39](https://github.com/nunovelasco-creator/M_Service/commit/4ca5be39203078ca65e54b443a8a0518ea915083) · 2026-12-17 — Apply approved premium launcher icon &#40;1.7.12&#41;
 - [ca5059e7](https://github.com/nunovelasco-creator/M_Service/commit/ca5059e7657526fef0d24193f69147c4089513b3) · 2026-12-17 — docs: mirror original application documentation
 - [e40ec56a](https://github.com/nunovelasco-creator/M_Service/commit/e40ec56a798d41c547b5d911b62408c349a81e54) · 2026-12-17 — docs: keep generated English strings safe in Python templates
 - [06ed6823](https://github.com/nunovelasco-creator/M_Service/commit/06ed6823c720d311cd2f4460c4b5fb5f88666da5) · 2026-12-17 — docs: use English-only README content and templates
 - [517da110](https://github.com/nunovelasco-creator/M_Service/commit/517da11061a59280793659696d5162ed1c3b9afd) · 2026-12-17 — docs: use English-only README content and templates
-- [f769f829](https://github.com/nunovelasco-creator/M_Service/commit/f769f829a54e9b9ee1bb27a4d852b342c3527766) · 2026-12-17 — docs: use English-only README content and templates
-- [f70cf1df](https://github.com/nunovelasco-creator/M_Service/commit/f70cf1dfa2f9d6e98bdbcf2e55e1a5b3b8ab60e1) · 2026-12-17 — Align M&#95;Service 1.7.11 manifest with existing M&#95;STORE renderer 2.1.19
 
 <!-- M-DOCS:END -->
 
