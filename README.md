@@ -26,7 +26,7 @@
 
 > Secção gerada automaticamente a partir do código, releases e catálogo. Não implica validação física no MGU. As secções descritivas abaixo mantêm o histórico do projeto.
 
-- **Última alteração na main:** [c38670d1](https://github.com/nunovelasco-creator/M_Service/commit/c38670d15630bbc588b9b6c1db54c3165afdb52a) — 2026-12-17
+- **Última alteração na main:** [f70cf1df](https://github.com/nunovelasco-creator/M_Service/commit/f70cf1dfa2f9d6e98bdbcf2e55e1a5b3b8ab60e1) — 2026-12-17
 - **Código e histórico:** [Commits](https://github.com/nunovelasco-creator/M_Service/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Service/releases) · [Testes / Actions](https://github.com/nunovelasco-creator/M_Service/actions)
 - **Base upstream registada:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -34,15 +34,18 @@
 
 | Componente | Versão | Fonte |
 |---|---|---|
-| M&#95;Service | 1.7.10 | [Manifesto](https://github.com/nunovelasco-creator/M_Service/blob/main/apps/service/app.json) |
+| M&#95;Service | 1.7.11 | [Manifesto](https://github.com/nunovelasco-creator/M_Service/blob/main/apps/service/app.json) |
 
 ### Publicações recentes / Recent releases
 
-Ainda não há releases versionadas publicadas neste repositório.
+- [v1.7.10](https://github.com/nunovelasco-creator/M_Service/releases/tag/v1.7.10) — 2026-12-17
+- [Catálogo de instalação](https://github.com/nunovelasco-creator/M_Service/releases/tag/catalog)
 - [Consultar versões efetivamente disponíveis na M_STORE](https://github.com/nunovelasco-creator/M_STORE#estado-atual--current-status)
 
 ### Histórico recente / Recent changes
 
+- [f70cf1df](https://github.com/nunovelasco-creator/M_Service/commit/f70cf1dfa2f9d6e98bdbcf2e55e1a5b3b8ab60e1) · 2026-12-17 — Align M&#95;Service 1.7.11 manifest with existing M&#95;STORE renderer 2.1.19
+- [de36edb4](https://github.com/nunovelasco-creator/M_Service/commit/de36edb4bbf527acf81a3bdb7940cfcccc29952c) · 2026-12-17 — docs: mirror original application documentation
 - [c38670d1](https://github.com/nunovelasco-creator/M_Service/commit/c38670d15630bbc588b9b6c1db54c3165afdb52a) · 2026-12-17 — Configure guarded 12-hour upstream qualification, SDK-free packaging, documentation and publishing
 - [71059439](https://github.com/nunovelasco-creator/M_Service/commit/71059439ebef61ee36a4ff21cee5cb322579a3ee) · 2026-12-17 — Import exact upstream Service 1.7.9 source with approved M&#95;Service icon and branding
 - [48a41aac](https://github.com/nunovelasco-creator/M_Service/commit/48a41aac8657e2c7edad2eccfdc232ac0aed9e0c) · 2026-12-17 — Initial commit
