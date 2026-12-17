@@ -36,7 +36,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 > Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Latest change on main:** [06ed6823](https://github.com/nunovelasco-creator/M_Service/commit/06ed6823c720d311cd2f4460c4b5fb5f88666da5) — 2026-12-17
+- **Latest change on main:** [e40ec56a](https://github.com/nunovelasco-creator/M_Service/commit/e40ec56a798d41c547b5d911b62408c349a81e54) — 2026-12-17
 - **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_Service/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Service/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_Service/actions)
 - **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
@@ -55,6 +55,7 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 
 ### Recent changes
 
+- [e40ec56a](https://github.com/nunovelasco-creator/M_Service/commit/e40ec56a798d41c547b5d911b62408c349a81e54) · 2026-12-17 — docs: keep generated English strings safe in Python templates
 - [06ed6823](https://github.com/nunovelasco-creator/M_Service/commit/06ed6823c720d311cd2f4460c4b5fb5f88666da5) · 2026-12-17 — docs: use English-only README content and templates
 - [517da110](https://github.com/nunovelasco-creator/M_Service/commit/517da11061a59280793659696d5162ed1c3b9afd) · 2026-12-17 — docs: use English-only README content and templates
 - [f769f829](https://github.com/nunovelasco-creator/M_Service/commit/f769f829a54e9b9ee1bb27a4d852b342c3527766) · 2026-12-17 — docs: use English-only README content and templates
@@ -62,7 +63,6 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 - [de36edb4](https://github.com/nunovelasco-creator/M_Service/commit/de36edb4bbf527acf81a3bdb7940cfcccc29952c) · 2026-12-17 — docs: mirror original application documentation
 - [c38670d1](https://github.com/nunovelasco-creator/M_Service/commit/c38670d15630bbc588b9b6c1db54c3165afdb52a) · 2026-12-17 — Configure guarded 12-hour upstream qualification, SDK-free packaging, documentation and publishing
 - [71059439](https://github.com/nunovelasco-creator/M_Service/commit/71059439ebef61ee36a4ff21cee5cb322579a3ee) · 2026-12-17 — Import exact upstream Service 1.7.9 source with approved M&#95;Service icon and branding
-- [48a41aac](https://github.com/nunovelasco-creator/M_Service/commit/48a41aac8657e2c7edad2eccfdc232ac0aed9e0c) · 2026-12-17 — Initial commit
 
 <!-- M-DOCS:END -->
 
