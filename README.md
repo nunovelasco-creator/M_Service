@@ -1,48 +1,58 @@
 # M_Service
 
+<!-- M-DISTRIBUTION:BEGIN -->
+## M_STORE distribution
+
+**Status checked on 2026-12-17:** Version **1.7.11** is present in the central catalog (ID `service`). Read-only CBS information; it does not reset service counters.
+
+[Current catalog](https://github.com/nunovelasco-creator/M_STORE/blob/main/catalog.json) · [Sync status](https://github.com/nunovelasco-creator/M_STORE/blob/main/status.json) · [Integration policy](https://github.com/nunovelasco-creator/M_STORE/blob/main/UPSTREAM_POLICY.md)
+
+The live catalog takes precedence over this dated snapshot. Catalog inclusion does not establish physical MGU validation.
+<!-- M-DISTRIBUTION:END -->
+
 <!-- M-UPSTREAM-DOCS:BEGIN -->
-## M_Service — adaptação do projeto original
+## M_Service — adaptation of the original project
 
-**Origem:** [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps) · [base aceite 24afb6465027](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
+**Upstream:** [cauliflowermossgrape/idrive7-apps](https://github.com/cauliflowermossgrape/idrive7-apps) · [accepted baseline 24afb6465027](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
-**Alterações específicas da nossa aplicação:** Nome e ícone próprios. Margem transparente para o foco nativo; layout, lógica e funções originais preservados.
+**M-specific changes:** Custom name and icon. Transparent margin for native focus; original layout, logic and functions preserved.
 
-**Instalação da versão M:** [M_STORE](https://github.com/nunovelasco-creator/M_STORE#estado-atual--current-status). Não instalar simultaneamente a versão original com o mesmo ID.
+**Installing the M edition:** [M_STORE](https://github.com/nunovelasco-creator/M_STORE#current-status). Do not install the original edition with the same ID at the same time.
 
-### Descrição e imagens do autor original
+### Original author's description and screenshots
 
-> As imagens e instruções originais documentam o upstream; não são garantia de que o layout M ou a validação física sejam idênticos.
+> Original screenshots and instructions describe the upstream project; they do not establish identical M layouts or physical validation.
 
 - **Service** — The car's service requirements (BMW Condition Based Service) as the iDrive's own *Vehicle status > Service requirements* shows them: engine oil, brakes, brake fluid, vehicle check, inspection and the rest, each with the distance and date the car gives (in its own language and units; a language the app's fonts have no glyphs for, such as Korean, shows the item's English name and the date's numbers instead of a "?" per character), coloured green / yellow / red, a summary of the next service, and the item's service hint text as details. Read from the instrument cluster (`KombiInterface_2`). Read-only: these cars offer the head unit no service reset (that is done in the cluster's own menu or by a workshop).
 
 ![Original service screenshot](https://raw.githubusercontent.com/cauliflowermossgrape/idrive7-apps/24afb6465027f4b4cb342251ae7ae306c8643086/docs/screens/service.png)
 
-[Documentação e instruções originais completas](docs/upstream/README.md) · [Licença original](docs/upstream/LICENSE.original)
+[Full original documentation and instructions](docs/upstream/README.md) · [Original license](docs/upstream/LICENSE.original)
 
 <!-- M-UPSTREAM-DOCS:END -->
 
 <!-- M-DOCS:BEGIN -->
-## Estado atual / Current status
+## Current status
 
-> Secção gerada automaticamente a partir do código, releases e catálogo. Não implica validação física no MGU. As secções descritivas abaixo mantêm o histórico do projeto.
+> Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.
 
-- **Última alteração na main:** [f70cf1df](https://github.com/nunovelasco-creator/M_Service/commit/f70cf1dfa2f9d6e98bdbcf2e55e1a5b3b8ab60e1) — 2026-12-17
-- **Código e histórico:** [Commits](https://github.com/nunovelasco-creator/M_Service/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Service/releases) · [Testes / Actions](https://github.com/nunovelasco-creator/M_Service/actions)
-- **Base upstream registada:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
+- **Latest change on main:** [f70cf1df](https://github.com/nunovelasco-creator/M_Service/commit/f70cf1dfa2f9d6e98bdbcf2e55e1a5b3b8ab60e1) — 2026-12-17
+- **Code and history:** [Commits](https://github.com/nunovelasco-creator/M_Service/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Service/releases) · [Tests / Actions](https://github.com/nunovelasco-creator/M_Service/actions)
+- **Recorded upstream baseline:** [24afb646](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086)
 
-### Versões no código / Source versions
+### Source versions
 
-| Componente | Versão | Fonte |
+| Component | Version | Source |
 |---|---|---|
-| M&#95;Service | 1.7.11 | [Manifesto](https://github.com/nunovelasco-creator/M_Service/blob/main/apps/service/app.json) |
+| M&#95;Service | 1.7.11 | [Manifest](https://github.com/nunovelasco-creator/M_Service/blob/main/apps/service/app.json) |
 
-### Publicações recentes / Recent releases
+### Recent releases
 
 - [v1.7.10](https://github.com/nunovelasco-creator/M_Service/releases/tag/v1.7.10) — 2026-12-17
-- [Catálogo de instalação](https://github.com/nunovelasco-creator/M_Service/releases/tag/catalog)
-- [Consultar versões efetivamente disponíveis na M_STORE](https://github.com/nunovelasco-creator/M_STORE#estado-atual--current-status)
+- [Installation catalog](https://github.com/nunovelasco-creator/M_Service/releases/tag/catalog)
+- [See versions actually available in M_STORE](https://github.com/nunovelasco-creator/M_STORE#current-status)
 
-### Histórico recente / Recent changes
+### Recent changes
 
 - [f70cf1df](https://github.com/nunovelasco-creator/M_Service/commit/f70cf1dfa2f9d6e98bdbcf2e55e1a5b3b8ab60e1) · 2026-12-17 — Align M&#95;Service 1.7.11 manifest with existing M&#95;STORE renderer 2.1.19
 - [de36edb4](https://github.com/nunovelasco-creator/M_Service/commit/de36edb4bbf527acf81a3bdb7940cfcccc29952c) · 2026-12-17 — docs: mirror original application documentation
@@ -52,12 +62,12 @@
 
 <!-- M-DOCS:END -->
 
-Adaptação independente da [Service](https://github.com/cauliflowermossgrape/idrive7-apps/tree/24afb6465027f4b4cb342251ae7ae306c8643086/apps/service) para BMW MGU. Código funcional, layout, menus, configurações e ID original `service` preservados. Alterações locais: nome, ícone próprio de 140 × 140 com margem transparente para o foco nativo, versão de distribuição 1.7.11. Não instalar em simultâneo com a versão original. Primeira distribuição ID7; validação física pendente.
+Independent BMW MGU adaptation of [Service](https://github.com/cauliflowermossgrape/idrive7-apps/tree/24afb6465027f4b4cb342251ae7ae306c8643086/apps/service). Functional code, layout, menus, settings and original ID `service` preserved. Custom name, 140 × 140 icon with transparent margin for native focus, distribution version 1.7.11. Do not install alongside the original. Initial distribution ID7; physical validation pending.
 
 ![M_Service](apps/service/icon.png)
 
-Base upstream 1.7.9 / [24afb6465027](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086). Licença MIT e créditos originais preservados. [M_STORE](https://github.com/nunovelasco-creator/M_STORE) · [Política upstream](https://github.com/nunovelasco-creator/M_STORE/blob/main/UPSTREAM_POLICY.md) · [Manual original](https://github.com/cauliflowermossgrape/idrive7-apps/blob/24afb6465027f4b4cb342251ae7ae306c8643086/README.md)
+Upstream baseline 1.7.9 / [24afb6465027](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086). MIT license and original credits retained. [M_STORE](https://github.com/nunovelasco-creator/M_STORE) · [Upstream policy](https://github.com/nunovelasco-creator/M_STORE/blob/main/UPSTREAM_POLICY.md) · [Original manual](https://github.com/cauliflowermossgrape/idrive7-apps/blob/24afb6465027f4b4cb342251ae7ae306c8643086/README.md)
 
-### Compatibilidade da M_STORE
+### M_STORE compatibility
 
-A versão 1.7.11 apenas alinha o requisito mínimo do manifesto com `idrive7-renderd 2.1.19`, já distribuído pela M_STORE. O upstream Service 1.7.9 requer 2.1.15. Nenhum runtime é incluído, substituído ou alterado; a qualificação física continua pendente. Os 12 ficheiros JavaScript originais mantêm os hashes upstream.
+Version 1.7.11 only aligns the manifest minimum with the existing M_STORE `idrive7-renderd 2.1.19`. Upstream Service 1.7.9 requires 2.1.15. No runtime is bundled, replaced or modified; physical qualification remains pending. All 12 original JavaScript files retain upstream hashes.
