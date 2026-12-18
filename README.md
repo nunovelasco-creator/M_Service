@@ -1,13 +1,24 @@
 # M_Service
 
+<!-- M-PROJECT-UPDATE:BEGIN -->
+<img src="apps/service/icon.png" alt="M_Service launcher icon" width="144" />
+
+## Latest project update — 2026-12-18
+
+Original read-only BMW Condition Based Service information is preserved; no service counter reset is provided. Approved HD artwork was qualified in source package 1.7.13, with native-size artwork in central version 1.7.14.
+
+[Approved HD icon master](https://github.com/nunovelasco-creator/M_STORE/blob/main/branding/hd-352/M_Service.png) · [Source history](https://github.com/nunovelasco-creator/M_Service/commits/main) · [Releases](https://github.com/nunovelasco-creator/M_Service/releases)
+<!-- M-PROJECT-UPDATE:END -->
+
+
 <!-- M-DISTRIBUTION:BEGIN -->
 ## M_STORE distribution
 
-**Status checked on 2026-12-17:** Version **1.7.11** is present in the central catalog (ID `service`). Read-only CBS information; it does not reset service counters.
+**Status checked on 2026-12-18:** **M_Service 1.7.14** is present in the central catalog (installation ID `service`). Available in catalog. The central package version may differ from the source release; catalog inclusion does not itself establish physical validation.
 
 [Current catalog](https://github.com/nunovelasco-creator/M_STORE/blob/main/catalog.json) · [Sync status](https://github.com/nunovelasco-creator/M_STORE/blob/main/status.json) · [Integration policy](https://github.com/nunovelasco-creator/M_STORE/blob/main/UPSTREAM_POLICY.md)
 
-The live catalog takes precedence over this dated snapshot. Catalog inclusion does not establish physical MGU validation.
+The live catalog takes precedence over this dated snapshot.
 <!-- M-DISTRIBUTION:END -->
 
 <!-- M-UPSTREAM-DOCS:BEGIN -->
@@ -70,8 +81,6 @@ The live catalog takes precedence over this dated snapshot. Catalog inclusion do
 <!-- M-DOCS:END -->
 
 Independent BMW MGU adaptation of [Service](https://github.com/cauliflowermossgrape/idrive7-apps/tree/24afb6465027f4b4cb342251ae7ae306c8643086/apps/service). Functional code, layout, menus, settings and original ID `service` preserved. Custom name, 140 × 140 icon with transparent margin for native focus, distribution version 1.7.11. Do not install alongside the original. Initial distribution ID7; physical validation pending.
-
-![M_Service](apps/service/icon.png)
 
 Upstream baseline 1.7.9 / [24afb6465027](https://github.com/cauliflowermossgrape/idrive7-apps/commit/24afb6465027f4b4cb342251ae7ae306c8643086). MIT license and original credits retained. [M_STORE](https://github.com/nunovelasco-creator/M_STORE) · [Upstream policy](https://github.com/nunovelasco-creator/M_STORE/blob/main/UPSTREAM_POLICY.md) · [Original manual](https://github.com/cauliflowermossgrape/idrive7-apps/blob/24afb6465027f4b4cb342251ae7ae306c8643086/README.md)
 
